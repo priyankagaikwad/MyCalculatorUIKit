@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="MyCalculatorConsoaring" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="O6E-50-kIF">
+                                <rect key="frame" x="0.0" y="283.33333333333326" width="393" height="500.66666666666674"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="69U-8a-kXa">
+                                    <size key="itemSize" width="128" height="128"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <cells/>
+                            </collectionView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="E4t-tA-zXD">
+                                <rect key="frame" x="0.0" y="189" width="393" height="94.333333333333314"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dZo-ze-KNO">
+                                        <rect key="frame" x="2" y="20" width="389" height="69.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="58"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="dZo-ze-KNO" secondAttribute="trailing" constant="2" id="J2N-Qw-nTq"/>
+                                    <constraint firstItem="dZo-ze-KNO" firstAttribute="top" secondItem="E4t-tA-zXD" secondAttribute="top" constant="20" symbolic="YES" id="XK8-mh-9VX"/>
+                                    <constraint firstAttribute="bottom" secondItem="dZo-ze-KNO" secondAttribute="bottom" constant="5" id="cFS-sE-tmG"/>
+                                    <constraint firstItem="dZo-ze-KNO" firstAttribute="leading" secondItem="E4t-tA-zXD" secondAttribute="leading" constant="2" id="l0V-KT-08S"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="E4t-tA-zXD" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="IX5-I2-cKt"/>
+                            <constraint firstItem="E4t-tA-zXD" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="Mcs-2Z-T1i"/>
+                            <constraint firstItem="E4t-tA-zXD" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="71" id="TdI-SP-oSL"/>
+                            <constraint firstItem="O6E-50-kIF" firstAttribute="leading" secondItem="E4t-tA-zXD" secondAttribute="leading" id="Voc-Pm-Evr"/>
+                            <constraint firstItem="O6E-50-kIF" firstAttribute="trailing" secondItem="E4t-tA-zXD" secondAttribute="trailing" id="dDi-OZ-bAJ"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="O6E-50-kIF" secondAttribute="bottom" id="jqr-sL-uc6"/>
+                            <constraint firstItem="O6E-50-kIF" firstAttribute="top" secondItem="E4t-tA-zXD" secondAttribute="bottom" id="rtW-7l-Hq5"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="collectionView" destination="O6E-50-kIF" id="5X1-uF-gAT"/>
+                        <outlet property="displayLabel" destination="dZo-ze-KNO" id="ss1-XR-WPM"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="20.610687022900763" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
